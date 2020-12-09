@@ -1,1 +1,1 @@
-# Hello, everyone.  This is where we put important stuff to document our projects. ![](http://www.nyan.cat/cats/xmas.gif)
+# Hello, everyone.  This is where we put important stuff to document our projects. 
