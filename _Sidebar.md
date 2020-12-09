@@ -1,5 +1,3 @@
-# This is where I keep my stuff
-
 ## Important images
 - ![](https://miro.medium.com/max/600/0*VcMPr1unIjAIHw2j.jpg)
 - ![](https://miro.medium.com/max/1200/0*tmfbLDU_hIeg0B3B.jpg)
