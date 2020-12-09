@@ -9,7 +9,9 @@
 ## Exhibit C
 ![](https://www.thecoderpedia.com/wp-content/uploads/2020/06/JavaScript-Developer-Memes.jpg?x85234)
 
-`struct group_info init_groups = { .usage = ATOMIC_INIT(2) };
+## Code snippet example
+
+` struct group_info init_groups = { .usage = ATOMIC_INIT(2) };
 
 struct group_info *groups_alloc(int gidsetsize){
 
